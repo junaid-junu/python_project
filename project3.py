@@ -136,6 +136,8 @@ class ButEntHnd:
         for row in self.tree.get_children():
             self.tree.delete(row)
 
+
+            
         mycursor.execute("SELECT Name, Phone_Number, Email, Address FROM contacts")
         rows = mycursor.fetchall()
 
